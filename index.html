@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lo de Pepe | Cafetería en Buenos Aires</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header>
+    <div class="container header-inner">
+      <img src="logo.png" alt="Lo de Pepe" class="logo">
+      <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="#pedidos">Pedidos</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / INICIO -->
+  <section id="inicio" class="hero">
+    <div class="container">
+      <h1>Lo de Pepe</h1>
+      <p>Café de especialidad y buena onda en Buenos Aires.</p>
+      <a href="#pedidos" class="btn">Hacer un pedido</a>
+      <a href="#reservas" class="btn btn-outline">Reservar mesa</a>
+    </div>
+  </section>
+
+  <!-- MENÚ -->
+  <section id="menu" class="section">
+    <div class="container">
+      <h2>Nuestro Menú</h2>
+      <p class="subtitulo">Algunos de nuestros favoritos. Para el menú completo, consultanos por WhatsApp.</p>
+
+      <div class="menu-grid">
+        <div class="menu-item">
+          <h3>Café de especialidad</h3>
+          <p>Cortado, latte, flat white, filtrado.</p>
+          <span class="precio">$3.500 – $5.000</span>
+        </div>
+        <div class="menu-item">
+          <h3>Medialunas</h3>
+          <p>Recién horneadas, de manteca o grasa.</p>
+          <span class="precio">$1.200 c/u</span>
+        </div>
+        <div class="menu-item">
+          <h3>Tostadas y sándwiches</h3>
+          <p>Con palta, jamón y queso, o vegetarianos.</p>
+          <span class="precio">$4.500 – $7.000</span>
+        </div>
+        <div class="menu-item">
+          <h3>Pastelería casera</h3>
+          <p>Budines, cookies, tartas del día.</p>
+          <span class="precio">$3.000 – $5.500</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEDIDOS (WhatsApp) -->
+  <section id="pedidos" class="section section-alt">
+    <div class="container">
+      <h2>Hacer un Pedido</h2>
+      <p>Armá tu pedido y envianos el mensaje por WhatsApp. Te confirmamos disponibilidad y tiempo de preparación.</p>
+
+      <form id="form-pedido" class="form-card">
+        <label>Tu nombre
+          <input type="text" id="pedido-nombre" required placeholder="Ej: Juan">
+        </label>
+
+        <label>¿Qué querés pedir?
+          <textarea id="pedido-detalle" rows="4" required placeholder="Ej: 2 cafés con leche, 3 medialunas de manteca, 1 tostado de jamón y queso"></textarea>
+        </label>
+
+        <label>¿Retirás o pedís delivery?
+          <select id="pedido-tipo">
+            <option value="Retiro en local">Retiro en local</option>
+            <option value="Delivery">Delivery</option>
+          </select>
+        </label>
+
+        <label>Dirección (si es delivery)
+          <input type="text" id="pedido-direccion" placeholder="Ej: Av. Corrientes 1234, 5º B">
+        </label>
+
+        <button type="submit" class="btn">Enviar pedido por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- RESERVAS (WhatsApp) -->
+  <section id="reservas" class="section">
+    <div class="container">
+      <h2>Reservar una Mesa</h2>
+      <p>Completá los datos y te enviamos la solicitud por WhatsApp para confirmar disponibilidad.</p>
+
+      <form id="form-reserva" class="form-card">
+        <label>Tu nombre
+          <input type="text" id="reserva-nombre" required placeholder="Ej: María">
+        </label>
+
+        <label>Fecha
+          <input type="date" id="reserva-fecha" required>
+        </label>
+
+        <label>Hora
+          <input type="time" id="reserva-hora" required>
+        </label>
+
+        <label>Cantidad de personas
+          <input type="number" id="reserva-personas" min="1" max="20" required placeholder="Ej: 4">
+        </label>
+
+        <label>Comentarios (opcional)
+          <textarea id="reserva-notas" rows="2" placeholder="Ej: mesa cerca de la ventana, cumpleaños"></textarea>
+        </label>
+
+        <button type="submit" class="btn">Solicitar reserva por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section section-alt">
+    <div class="container">
+      <h2>Encontranos</h2>
+      <div class="contacto-grid">
+        <div>
+          <h3>Dirección</h3>
+          <p>Av. Corrientes 1234, CABA<br>Buenos Aires, Argentina</p>
+        </div>
+        <div>
+          <h3>Horarios</h3>
+          <p>Lunes a Sábado: 8:00 – 20:00<br>Domingo: 9:00 – 15:00</p>
+        </div>
+        <div>
+          <h3>Redes</h3>
+          <p>Instagram: <a href="https://instagram.com/lodepepe" target="_blank">@lodepepe</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Lo de Pepe · Cafetería en Buenos Aires</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
